@@ -57,20 +57,7 @@ Software engineer in California. I build small AI desks and keep each one in its
 | [tidepool](https://github.com/benjamin-s-cheng/tidepool) | Morning reading pile. Rank, dedupe, taste. |
 | [oncall-board](https://github.com/benjamin-s-cheng/oncall-board) | Go on-call pages. Quote the line or refuse. |
 
-## Activity
-
-<p>
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=benjamin-s-cheng&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=benjamin-s-cheng&layout=compact&theme=transparent&hide_border=true&langs_count=8" />
-</p>
-
-<p>
-  <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=benjamin-s-cheng&theme=transparent&hide_border=true" />
-</p>
-
 ## Attribution
 
 - Badges from [Shields.io](https://shields.io), which uses [Simple Icons](https://simpleicons.org).
 - Language icons from [skill-icons](https://github.com/tandpfun/skill-icons) by tandpfun.
-- Profile stats from [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) by Anurag Hazra.
-- Streak card from [github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats) by DenverCoder1.
